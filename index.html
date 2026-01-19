@@ -1,0 +1,133 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You 🖤</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #1a1a1a, #000000 70%);
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+  color: #fff;
+}
+
+.glow {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(255,105,180,0.25), transparent 70%);
+  filter: blur(60px);
+  animation: float 6s ease-in-out infinite;
+}
+
+.glow.two {
+  background: radial-gradient(circle, rgba(255,0,80,0.2), transparent 70%);
+  animation-delay: 3s;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-40px); }
+  100% { transform: translateY(0); }
+}
+
+.card {
+  position: relative;
+  max-width: 380px;
+  padding: 40px 30px;
+  border-radius: 24px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.08), rgba(0,0,0,0.6));
+  backdrop-filter: blur(18px);
+  box-shadow:
+    0 0 0 1px rgba(255,255,255,0.1),
+    0 30px 60px rgba(0,0,0,0.6);
+  text-align: center;
+  animation: fadeUp 1.6s ease;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  background: linear-gradient(90deg, #ffffff, #ff9acb, #ffffff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.divider {
+  width: 60px;
+  height: 2px;
+  margin: 14px auto 20px;
+  background: linear-gradient(90deg, transparent, #ff4d88, transparent);
+}
+
+p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #eaeaea;
+  opacity: 0.9;
+  margin-bottom: 16px;
+}
+
+.heart {
+  font-size: 2.6rem;
+  margin: 18px 0;
+  animation: pulse 1.4s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+.signature {
+  margin-top: 24px;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  opacity: 0.7;
+}
+
+.signature span {
+  color: #ff6fae;
+}
+
+  </style>
+</head>
+<body>  <div class="glow"></div>
+  <div class="glow two"></div>  <div class="card">
+    <h1>MIKA 🖤</h1>
+    <div class="divider"></div><p>
+  Even when the world sleeps,<br>
+  my heart stays awake for you, Mika.<br>
+  Every mile between us learns<br>
+  how beautifully we bleed into love.
+</p>
+
+<div class="heart">🩸💓</div>
+
+<p>
+  This love isn’t loud.<br>
+  It’s gentle, dark, and honest.<br>
+  Like blood beneath skin —<br>
+  warm, real, and choosing you.
+</p>
+
+<div class="signature">
+  Yours, bound in silence & stars <span>🩸✴️</span>
+</div>
+
+  </div></body>
+</html>
